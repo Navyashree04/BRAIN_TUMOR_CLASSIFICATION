@@ -84,8 +84,14 @@ The hybrid model misclassified 6 of 716 test images: 2 glioma ↔ meningioma swa
 ├── VGG16_ViT_Hybrid_BrainTumor(7153).ipynb   # proposed hybrid model
 ├── vit_7153.ipynb                            # ViT-B/16 baseline
 ├── vgg16_(7153).ipynb                        # VGG16 baseline
-└── BRAIN_TUMOR_CLASSIFICATION_FINAL.pdf      # full paper
+├── BRAIN_TUMOR_CLASSIFICATION_FINAL.pdf      # full paper
+├── ICCIS2026_REVISED_PAPER.pdf               # revised conference paper (ICCIS 2026)
+└── LICENSE                                   # MIT License
 ```
+
+## ʟɪᴄᴇɴꜱᴇ
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
